@@ -1,6 +1,6 @@
 name: apiverve_readabilityscore
 description: "Text Readability Score calculates the readability score and grade level of any text across standard formulas. It returns Flesch Reading Ease, Gunning Fog, Coleman-Liau, syllable and word counts, an average grade level, and a target audience label."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/readabilityscore?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/readabilityscore-api/tree/main/dart
 
